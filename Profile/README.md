@@ -14,14 +14,14 @@ Software products, developer tools, Unity solutions, applications, and interacti
 
 <div align="center">
 
-<a href="https://github.com/Tools-Studio-Packages">
-<img src="https://github.com/Tools-Studio-Packages.png" width="100"/>
+<a href="https://github.com/tools-studio">
+<img src="https://github.com/tools-studio.png" width="100"/>
 </a>
 
 <br>
 
 <h3>
-<a href="https://github.com/Tools-Studio-Packages">
+<a href="https://github.com/tools-studio">
 Tools Studio
 </a>
 </h3>
@@ -198,7 +198,7 @@ Games and experimental projects exploring new ideas.
 
 &nbsp;&nbsp;&nbsp;&nbsp;
 
-<a href="https://github.com/Tools-Studio-Packages">
+<a href="https://github.com/tools-studio">
 <img src="https://cdn.simpleicons.org/github/ffffff" width="38"/>
 <br>
 
